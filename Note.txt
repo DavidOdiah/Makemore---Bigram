@@ -1,0 +1,8 @@
+We follow the following process when creating:
+    - We first start by creating our individual character Bigrams.
+    - We create the statistics of the Bigrams to know how often a character Bigram occurs by counting the unique Bigrams.
+    - Convert our Bigram Statistics into a 2D array to better represent our data.
+    - We can visualize our data if we want.
+    - Create your Bigram generator.
+    - Create our loss metric.
+    
